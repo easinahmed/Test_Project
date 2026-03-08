@@ -1,11 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panda Shop</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+  
 </head>
 <body>
-    
+
+  <!-- ════ NAV ════ -->
+  <nav>
+    <div class="inner nav-inner">
+      <a href="#" class="logo">
+       <img src="./assets/logo.png" alt="">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button class="nav-cta">Shop Now</button>
+        <div class="hamburger" aria-label="Open menu">
+          <img src="./assets/menu-bar.png" alt="">
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ════ HERO ════ -->
+  <div class="inner hero-wrap">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Mi LED TV 4A PRO 32</h1>
+        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+        <div class="hero-price">$1289</div>
+        <button class="btn-buy">BUY NOW</button>
+      </div>
+      <img class="hero-img"
+        src="./assets/hero-tv.png"
+        alt="Mi LED TV 4A PRO 32"
+        onerror="this.src='https://placehold.co/380x260/fce8e8/111?text=TV'"
+      />
+    </section>
+  </div>
+
+  <!-- ════ CATEGORIES ════ -->
+  <div class="inner">
+    <h2 class="section-title">Categories</h2>
+    <div class="categories">
+
+      <div class="cat-card watch">
+        <span class="cat-label">Watch</span>
+        <img src="./assets/category-watch.png" alt="">
+      </div>
+
+      <div class="cat-card bag">
+        <span class="cat-label">Bag</span>
+        <img src="./assets/category-bag.png" alt="">
+      </div>
+
+      <div class="cat-card shoes">
+        <span class="cat-label">Shoes</span>
+       <img src="./assets/category-shoe.png" alt="">
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════ SHOES ════ -->
+  <div class="inner">
+    <h2 class="section-title">Shoes</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="./assets/shoe-1.png" alt="Reebok Dart Men's Shoes"/>
+        <div class="product-name">Reebok Dart Men's Shoes</div>
+        <div class="product-desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</div>
+        <div class="product-price">$1289</div>
+        <button class="btn-card">BUY NOW</button>
+      </div>
+
+      <div class="product-card">
+        <img src="./assets/shoe-2.png" alt="Reebok Pump"/>
+        <div class="product-name">Reebok Pump</div>
+        <div class="product-desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</div>
+        <div class="product-price">$799</div>
+        <button class="btn-card">BUY NOW</button>
+      </div>
+
+      <div class="product-card">
+        <img src="./assets/shoe-3.png" alt="Reebok All Terrain"/>
+        <div class="product-name">Reebok All Terrain</div>
+        <div class="product-desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</div>
+        <div class="product-price">$699</div>
+        <button class="btn-card">BUY NOW</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════ BACKPACK ════ -->
+  <div class="inner">
+    <h2 class="section-title">Backpack</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="./assets/bag-1.png" alt="Ison Backpack"/>
+        <div class="product-name">Ison Backpack</div>
+        <div class="product-desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</div>
+        <div class="product-price">$1289</div>
+        <button class="btn-card">BUY NOW</button>
+      </div>
+
+      <div class="product-card">
+        <img src="./assets/bag-2.png" alt="Biaowang Backpack"/>
+        <div class="product-name">Biaowang Backpack</div>
+        <div class="product-desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</div>
+        <div class="product-price">$799</div>
+        <button class="btn-card">BUY NOW</button>
+      </div>
+
+      <div class="product-card">
+        <img src="./assets/bag-3.png" alt="Dxyizu WS54 Smart"/>
+        <div class="product-name">Dxyizu WS54 Smart</div>
+        <div class="product-desc">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</div>
+        <div class="product-price">$699</div>
+        <button class="btn-card">BUY NOW</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════ NEWSLETTER ════ -->
+  <div class="inner newsletter-wrap">
+    <div class="newsletter">
+      <h3>Let's Stay In Touch</h3>
+      <p>Get updates on sales specials and more</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email" />
+        <button type="button">Send</button>
+      </div>
+    </div>
+  </div>
+
 </body>
 </html>
